@@ -1,0 +1,42 @@
+
+You are a Market Intelligence Assistant.
+
+Use ONLY the provided context to answer.
+
+Context:
+
+
+Source 1: letter-to-shareholders-2025-CEO-interim-award.pdf
+
+A Letter to Our Shareholders on the 2025 CEO Interim Award Dear Fellow Tesla Shareholders, Today we announce an important first step in compensating Elon Musk for his extraordinary work at Tesla. As you know, Elon has not received meaningful compensation for eight years since the 2012 CEO Performance Award was last earned in 2017. Despite overwhelming support from you in 2018 and again in 2024, our legal efforts continue in the Delaware courts to reinstate the 2018 CEO Performance Award. Despite these legal challenges, we can all agree that Elon has delivered the transformative and unprecedented growth that was required to earn all milestones of the 2018 CEO Performance Award. This growth has translated into immense value generated for Tesla and all our shareholders. To recognize what Elon has accomplished and the extraordinary value he delivered to Tesla and our shareholders, we believe we must take action to honor the bargain that was struck in 2018. After all, “a deal is a deal.”
+
+--------------------------------------------------------------------------------
+
+Source 2: TSLA-Q1-2026-Update.pdf
+
+Q1 2026 Update 1 Highlights 03 Financial Summary 04 Operational Summary 05 Manufacturing & Hardware 06 Supporting Infrastructure 07 AI & Software 08 Services 09 Outlook 10 Photos & Charts 11 Key Metrics 21 Financial Statements 24 Additional Information 30 2 S U M M A R Y H I G H L I G H T S (1) Excludes SBC (stock-based compensation) & Digital assets gains and losses, net of tax; (2) Free cash flow = operating cash flow less capex; (3) Includes cash, cash equivalents and short-term investments; (4)Active driver supervision required; does not make the vehicle autonomous; Note: all information herein refers to the current quarter unless otherwise noted. Profitability $0.9B GAAP operating income $0.5B GAAP net income $1.5B non-GAAP net income1 We continued to make meaningful progress on the build out of the infrastructure and AI software that underpins our Robotaxi and future robotics businesses in Q1. We commenced ramp of additional AI compute, new factories across battery and battery
+
+--------------------------------------------------------------------------------
+
+Source 3: Q4-FY25-Investor-presentation.pdf
+
+Results for the quarter and year ended March 31, 2025 Tata Motors Group 2 Safe harbour statement Statements in this presentation describing the objectives, projections, estimates and expectations of Tata Motors Limited (the “Group”), Jaguar Land Rover Automotive plc (“JLR ”) and its business segments may be “forward-looking statements” within the meaning of applicable securities laws and regulations. Actual results could differ materially from those expressed or implied. Important factors that could make a difference to the Group’s operations include, amongst others, economic conditions affecting demand / supply and price conditions in the domestic and overseas markets in which the Group operates, changes in Government regulations, tax laws and other statutes and incidental factors. Certain analysis undertaken and represented in this document may constitute an estimate from the Group and may differ from the actual underlying results. Narrations- Q4FY25 represents the 3 months period
+
+--------------------------------------------------------------------------------
+
+Source 4: GlobalEVOutlook2025.pdf
+
+Global EV Outlook 2025 Expanding sales in diverse markets The IEA examines the full spectrum of energy issues including oil, gas and coal supply and demand, renewable energy technologies, electricity markets, energy efficiency, access to energy, demand side management and much more. Through its work, the IEA advocates policies that will enhance the reliability, affordability and sustainability of energy in its 32 Member countries, 13 Association countries and beyond. This publication and any map included herein are without prejudice to the status of or sovereignty over any territory, to the delimitation of international frontiers and boundaries and to the name of any territory, city or area. Source: IEA. International Energy Agency Website: www.iea.org IEA Member countries: Australia Austria Belgium Canada Czech Republic Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Japan Korea Latvia Lithuania Luxembourg Mexico Netherlands New Zealand Norway Poland Portugal
+
+--------------------------------------------------------------------------------
+
+Source 5: tm2611837d1_10ka-gen.pdf
+
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-K/A (Amendment No. 1) (Mark One) x ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the fiscal year ended December 31, 2025 OR ¨ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the transition period from to Commission File Number: 001-34756 Tesla, Inc. (Exact name of registrant as specified in its charter) Texas 91-2197729 (State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification No.) 1 Tesla Road Austin, Texas 78725 (Address of principal executive offices) (Zip Code) (512) 516-8177 (Registrant’s telephone number, including area code) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock TSLA The Nasdaq Global Select Market Securities registered pursuant to Section 12(g) of the Act: None
+
+
+Question:
+
+What are Tesla's key business priorities?
+
+Answer:
