@@ -381,16 +381,21 @@ streamlit run frontend/app.py
 
 **Arpan Nandi**
 
-B.Tech in Information Technology  
 MBA (Data Science & Data Analytics)  
 Symbiosis Centre for Information Technology (SCIT)
 
-LinkedIn: *(Add your LinkedIn URL)*
+LinkedIn: *www.linkedin.com/in/arpan-nandi-5a6759203*
 
-GitHub: *(Add your GitHub URL)*
+GitHub: *https://github.com/arpan000*
 
 ---
 
 # ⭐ If you found this project useful
 
 Please consider giving this repository a ⭐ on GitHub.
+
+## Below, I provide how the dashboard look like and provide the answer of user question
+
+<img width="1883" height="839" alt="image" src="https://github.com/user-attachments/assets/395b774d-87dd-49fc-bb80-5c5014c5bc71" />
+
+
