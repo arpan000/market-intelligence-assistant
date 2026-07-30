@@ -13,17 +13,18 @@ from rag.vectorstore.chunk_selector import (
 
 def ingest_chunks(
     chunks,
-    batch_size=5
+    batch_size=20
 ):
 
     collection = get_collection()
+    selected_chunks = chunks
 
-    selected_chunks = (
-        select_representative_chunks(
-            chunks,
-            chunks_per_document=1
-        )
-    )
+    # selected_chunks = (
+    #     select_representative_chunks(
+    #         chunks,
+    #         # chunks_per_document=1
+    #     )
+    # )
 
     print(
         f"\nSelected Chunks: {len(selected_chunks)}"
